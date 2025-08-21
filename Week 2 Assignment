@@ -1,0 +1,26 @@
+Q1 ---Retrieve query
+SELECT * FROM Payments
+WHERE CheckNumber=2390882221 AND PaymentDate ='2025-08-12' ;
+
+Q2 --- select query and order
+SELECT * FROM Orders
+WHERE OrdeDate ='2025-07-09' AND requiredDate='2025-07-06'
+ORDER BY DESC 
+
+
+Q3  --- query to display the firstName, lastName, and other details Employee table
+
+ SELECT *FROM Employee
+ WHERE First_Name '%jm%' , WHERE Last_Name '%wan%' AND email '%@gmail.com%'
+ WHERE job_tite ='Sales_Rep'
+ORDER BY DESC
+
+Q4.---a query to retrieve all the columns and records from the offices table.
+SELECT * FROM Office
+
+
+Q5----query to fetch
+SELECT  ProductName, QuantityStock
+FROM Products
+ORDER BY BuyPrice ASC
+LIMIT 5;
